@@ -4,32 +4,29 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
-    <title>Cafeteria</title>
-    <style>
-        body{
-            text-align: center;
-        }
-        header{
-            background-color: rgb(83, 48, 1);
-            padding: 20px;
-        }
+    <link rel="stylesheet" href="style.css">
+    
+    
+    <title>Gerenciamento de Cafeteria</title>
 
-    </style>
     
 </head>
+
 <body>
     <header>
-        <h1>LOGIN</h1>
+        <h1>BEM VINDO AO APP DA CAFETERIA </h1>
     </header>
-    
-    
-    <p>Seja bem vindo a Cafeteria</p>
 
-    <br>
-    <input type="text" placeholder="Digite seu email">
-    <br>
-    <button onclick="login()"><a href="dashboard.html">Entrar</a></button>
+    <main>
+        <h1 id="login">LOGIN</h1>
 
-    
+        <input type="text" id="button_login" placeholder="Informe seu Email">
+
+        <br>
+
+        <button onclick="login()" id="bt_login">ENTRAR</button>
+
+    </main>
+    <script src="javascript.js"></script>
 </body>
 </html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <title>Gerenciamento de Cafeteria</title>
+</head>
+<body>
+    <header>
+        <h1>CADASTRO DE FORNECEDOR</h1>
+        
+    </header>
+
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="#">Tipos de café</a>
+        <a href="#">Lotes/estoque</a>
+    </nav>
+
+    <div>
+        <h2>Cadastrar produtor: </h2>
+    </div>
+    
+    <main class="cadastro">
+        
+        <input id="nome_produtor" class="input_cadastro" placeholder="Nome do produtor">
+        <input id="contato_produtor" class="input_cadastro" placeholder="TEL ( XX ) XXXXX-XXXX">
+        <input id="regiao_produtor" class="input_cadastro" placeholder="Região do Produtor">
+
+        <button  onclick="addprodutor()" id="bt_produtor">Cadastrar</button>
+
+        <h2>Lista</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Nome</th>
+                    <th>Contato</th>
+                    <th>Região</th>
+                </tr>
+            </thead>
+            <tbody id="lista_produtor">
+                <!-- Os produtores serão adicionados aqui dinamicamente -->
+            </tbody>
+        </table>
+
+    </main>
+
+    
+<script src="javascript.js"></script>
+<body>
+    
+</body>
+</html>

@@ -1,0 +1,147 @@
+@charset "UTF-8";
+
+@media (max-width: 600px) {
+  /* regras só para celular */
+}
+
+:root { 
+    --cor01:#A66F5B;
+    --cor02: #733A2D;
+    --cor03: #400601;
+    --cor04: #260101;
+    --cor05:#0D0000;
+
+}
+
+*{
+    margin: 0px;
+    padding: 0px;
+}
+    
+
+body { 
+    background-color: var(--cor01) ;
+}
+
+header { 
+    background-color: var(--cor02);
+    padding: 60px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    
+
+}
+header > h1 { 
+    color: var(--cor03);
+}
+
+h1#login {
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 30px;
+    font-weight: bolder;
+    color: var(--cor03);
+
+}
+
+input{ 
+    display: block;
+    margin: 0 auto;
+    height: 35px;
+    width: 400px;
+  
+    border-radius: 10px;
+    
+    
+}
+#bt_login{
+    display: block;
+    margin-top: 10px;
+    margin: auto;
+    width: 400px;
+    height: 35px;
+    border-radius: 10px;
+    pointer-events: auto;
+
+    
+    color: var(--cor05);
+    
+}
+
+div#dashboard {
+    background-color: var(--cor02);
+
+    
+}
+nav { 
+    display: flex;
+    background-color:var(--cor01);
+    padding: 10px;
+    box-shadow: 0px 7px 7px rgba(0, 0, 0, 0.250);
+    
+}
+nav > a { 
+    color: var(--cor05);
+    padding: 10px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition-duration: .5s;
+}
+nav > a:hover {
+    background-color: var(--cor02);
+    color: var(--cor5); 
+}
+img { 
+    margin: 20px;
+    max-width: 300px;
+    padding: 50px;
+}
+
+img:hover { 
+    max-width: 500px;
+    padding: 100px;
+}
+
+main.cadastro{
+   
+    min-width: 300px;
+    max-width: 820px;
+    margin: auto;
+    padding: 20px;
+    margin-bottom: 30px;
+    background-color: white;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.411);
+    border-radius: 10px;
+}
+
+input { 
+    margin: 10px;
+}
+
+
+
+
+input.input_cadastro { 
+    padding: 4px;
+    
+
+    
+}
+
+table { 
+    width:100%; 
+    border-collapse: collapse; 
+}
+ th, td { 
+    border:1px solid #ccc; 
+    padding:8px; 
+}
+
+.btn_cadastro {
+    display: block;
+    margin: 10px auto;
+    width: 400px;
+    height: 35px;
+    border-radius: 10px;
+}
